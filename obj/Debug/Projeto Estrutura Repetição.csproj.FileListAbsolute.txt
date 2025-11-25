@@ -1,0 +1,11 @@
+U:\PA\Projeto Estrutura Repetição\bin\Debug\Projeto Estrutura Repetição.exe.config
+U:\PA\Projeto Estrutura Repetição\bin\Debug\Projeto Estrutura Repetição.exe
+U:\PA\Projeto Estrutura Repetição\bin\Debug\Projeto Estrutura Repetição.pdb
+U:\PA\Projeto Estrutura Repetição\obj\Debug\Projeto Estrutura Repetição.csproj.AssemblyReference.cache
+U:\PA\Projeto Estrutura Repetição\obj\Debug\Projeto_Estrutura_Repetição.Form1.resources
+U:\PA\Projeto Estrutura Repetição\obj\Debug\Projeto_Estrutura_Repetição.Properties.Resources.resources
+U:\PA\Projeto Estrutura Repetição\obj\Debug\Projeto Estrutura Repetição.csproj.GenerateResource.cache
+U:\PA\Projeto Estrutura Repetição\obj\Debug\Projeto Estrutura Repetição.csproj.CoreCompileInputs.cache
+U:\PA\Projeto Estrutura Repetição\obj\Debug\Projeto Estrutura Repetição.exe
+U:\PA\Projeto Estrutura Repetição\obj\Debug\Projeto Estrutura Repetição.pdb
+U:\PA\Projeto Estrutura Repetição\obj\Debug\Projeto_Estrutura_Repetição.Form2.resources
